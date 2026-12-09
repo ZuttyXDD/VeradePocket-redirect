@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>VeradePocket</title>
+
+    <meta name="robots" content="noindex, follow">
+
+    <script>
+        (function () {
+            const novoDominio = "https://veradepocket.com.br";
+
+            const destino =
+                novoDominio +
+                window.location.pathname +
+                window.location.search +
+                window.location.hash;
+
+            window.location.replace(destino);
+        })();
+    </script>
+</head>
+<body>
+    <p>Você está sendo redirecionado para o VeradePocket...</p>
+
+    <p>
+        Caso não seja redirecionado automaticamente,
+        <a href="https://veradepocket.com.br">
+            clique aqui.
+        </a>
+    </p>
+</body>
+</html>
